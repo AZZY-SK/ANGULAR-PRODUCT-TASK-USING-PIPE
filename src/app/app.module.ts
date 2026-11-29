@@ -16,6 +16,10 @@ import { FormsModule } from '@angular/forms';
 import {MatDialogModule} from '@angular/material/dialog';
 import { GetConfirmComponent } from './shared/component/get-confirm/get-confirm.component';
 import { CommonModule } from '@angular/common';
+import { MachineTestComponent } from './shared/component/machine-test/machine-test.component';
+import { MachineTodo1Component } from './shared/component/machine-test/machine-todo1/machine-todo1.component';
+import { MachineStudent1Component } from './shared/component/machine-test/machine-student1/machine-student1.component';
+import { MachineBlog1Component } from './shared/component/machine-test/machine-blog1/machine-blog1.component';
 
 
 @NgModule({
@@ -26,7 +30,11 @@ import { CommonModule } from '@angular/common';
     TododashboardComponent,
     TodoformComponent,
     TodolistComponent,
-    GetConfirmComponent
+    GetConfirmComponent,
+    MachineTestComponent,
+    MachineTodo1Component,
+    MachineStudent1Component,
+    MachineBlog1Component
   ],
   imports: [
     BrowserModule,

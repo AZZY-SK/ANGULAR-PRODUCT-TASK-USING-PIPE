@@ -17,10 +17,6 @@ import { ItodoArr } from "../model/todo";
     todoitem: 'Create Todo App',
     iscompleted: false
   },
-  {
-    todoid: '4',
-    todoitem: 'Learn Angular Material',
-    iscompleted: true
-  }
+ 
 ];
  

@@ -1,0 +1,52 @@
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-6 mt-4">
+            <div class="card mt-4">
+                <div class="card-header bg-info">
+                    <h3 class="text-center">{{isineditmode?"UPDATE TODO":"ADD TODO"}}</h3>
+                </div>
+                <div class="card-body">
+                      <div class="form">
+                          <div class="form-group">
+                                <label for="todoitem">TODO ITEM</label>
+                                <input type="text" class="form-control" #todoitem>
+                          </div>
+                          <div class="form-group">
+                                <label for="iscomplete">IS COMPLETED</label>
+                                <select name="" id="" class="form-control" #iscompleted>
+                                    <option value="true">yes</option>
+                                    <option value="false">no</option>
+                                </select>
+                          </div>
+                            <div class="form-group mt-4">
+                                <button class="btn btn-sm bg-info w-100 text-white mt-3" *ngIf="!isineditmode" (click)="onsubmit()">ADD TODO</button>
+                                <button class="btn btn-sm bg-info w-100 text-white mt-3" *ngIf="isineditmode" (click)="onupdate()">UPDATE TODO</button>
+                            </div>
+                      </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mt-4">
+            <div class="card mt-4">
+                <div class="card-header bg-info">
+                    <h3 class="text-center">TODO LIST</h3>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group" *ngFor="let todo of todoArr">
+                        <li class="list-group-item d-flex justify-content-between">
+                            <div>
+                                <input type="checkbox" class="mr-2" [checked]="todo.iscompleted">
+                                <strong>{{todo.todoitem}}</strong>
+                            </div>
+                            <div>
+                                <button mat-mini-fab class="bg-info" (click)="onedit(todo)"><mat-icon>edit</mat-icon></button>
+                                <button mat-mini-fab class="ml-4 bg-danger" (click)="ondelete(todo.todoid)"><mat-icon>delete</mat-icon></button>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
