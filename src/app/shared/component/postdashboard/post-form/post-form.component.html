@@ -1,0 +1,27 @@
+  
+
+    <div class="card border-dark">
+         <div class="card-header">
+              <h4 class="text-center">{{isineditmode?'UPDATE POST':'ADD POST'}}</h4>
+         </div>
+           <div class="card-body">
+              <form #form="ngForm" (ngSubmit)="onsubmit()">
+                    <div class="form-group">
+                        <label for="title">TITLE</label>
+                        <input required type="text" class="form-control" id="title" name="title" ngModel>
+                    </div>
+                    <div class="form-group">
+                        <label for="author">AUTHOR</label>
+                        <input required type="text" class="form-control" id="author" name="author" ngModel>
+                    </div>
+                    <div class="form-group">
+                           <label for="content">CONTENT</label>
+                           <textarea required name="content" id="content" ngModel class="form-control"></textarea>
+                    </div>
+                    <div class="form-group">
+                          <button type="submit" mat-raised-button class="addbtn" *ngIf="!isineditmode">ADD POST</button>
+                          <button type="button" mat-raised-button class="updatebtn "*ngIf="isineditmode" (click)="onupdate()">UPDATE POST</button>
+                    </div>
+              </form>
+        </div>
+    </div>

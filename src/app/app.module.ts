@@ -20,7 +20,11 @@ import { MachineTestComponent } from './shared/component/machine-test/machine-te
 import { MachineTodo1Component } from './shared/component/machine-test/machine-todo1/machine-todo1.component';
 import { MachineStudent1Component } from './shared/component/machine-test/machine-student1/machine-student1.component';
 import { MachineBlog1Component } from './shared/component/machine-test/machine-blog1/machine-blog1.component';
-
+import { PostdashboardComponent } from './shared/component/postdashboard/postdashboard.component';
+import { PostFormComponent } from './shared/component/postdashboard/post-form/post-form.component';
+import { PostCardComponent } from './shared/component/postdashboard/post-card/post-card.component';
+import {MatCardModule} from '@angular/material/card';
+import {MatDividerModule} from '@angular/material/divider';
 
 @NgModule({
   declarations: [
@@ -34,7 +38,10 @@ import { MachineBlog1Component } from './shared/component/machine-test/machine-b
     MachineTestComponent,
     MachineTodo1Component,
     MachineStudent1Component,
-    MachineBlog1Component
+    MachineBlog1Component,
+    PostdashboardComponent,
+    PostFormComponent,
+    PostCardComponent
   ],
   imports: [
     BrowserModule,
@@ -45,7 +52,9 @@ import { MachineBlog1Component } from './shared/component/machine-test/machine-b
     MatSnackBarModule,
     FormsModule,
     MatDialogModule,
-    CommonModule
+    CommonModule,
+    MatCardModule,
+    MatDividerModule
 
   ],
   providers: [],

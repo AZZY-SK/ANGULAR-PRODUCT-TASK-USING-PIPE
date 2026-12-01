@@ -1,0 +1,27 @@
+
+
+.editbtn{
+         color: rgb(230, 217, 202);
+      background-color:rgb(71, 27, 61); 
+}
+
+
+.removebtn{
+        color: rgb(230, 217, 202);
+      background-color:rgb(115, 4, 4); 
+}
+
+
+.my-card {
+  display: flex;
+  flex-direction: column;
+//   height: 100%;
+}
+
+mat-card-content {
+  flex-grow: 1;
+}
+
+mat-card-actions {
+  margin-top: auto;
+}

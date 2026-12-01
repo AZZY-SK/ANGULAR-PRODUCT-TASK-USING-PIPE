@@ -1,0 +1,27 @@
+  
+
+  .left-section {
+  background: linear-gradient(135deg, rgb(115, 4, 4), rgb(71, 27, 61));
+  color: white;
+  width: 85%;
+  min-height: 250px;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 15px;
+}
+
+.right-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.azhar{
+  margin-top: 5px;
+}

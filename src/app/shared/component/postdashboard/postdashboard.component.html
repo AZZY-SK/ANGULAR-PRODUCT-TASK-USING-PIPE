@@ -1,0 +1,32 @@
+<div class="container">
+    <div class="row mt-3 ">
+
+        <!-- Left Side Design -->
+        <div class="col-md-6 left-section">
+
+            <h1>Welcome to My Blog</h1>
+            <p>Create, manage and explore your posts.</p>
+            <span class="azhar">~ AZHAR</span>
+        </div>
+
+        <!-- right Side form -->
+        <div class="col-md-6  right-section">
+            <app-post-form [editobj]="editobj" (updatepost)="onupdate($event)"
+                (newpost)="onnewpost($event)"></app-post-form>
+        </div>
+    </div>
+
+    <!-- Second Row: Cards -->
+    <div class="row mt-4">
+        <ng-container *ngIf="postArr.length>0; else nodata">
+            <div class="col-md-4 mb-4" *ngFor="let post of postArr trackBy: trackById">
+                <app-post-card (delteobj)="ondelete($event)" (editobj)="onedit($event)" [post]="post"></app-post-card>
+            </div>
+        </ng-container>
+    </div>
+    <ng-template #nodata>
+        <div class="col-md-8">
+            <h3 class="text-center">no data available!!</h3>
+        </div>
+    </ng-template>
+</div>
