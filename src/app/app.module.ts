@@ -25,7 +25,8 @@ import { PostFormComponent } from './shared/component/postdashboard/post-form/po
 import { PostCardComponent } from './shared/component/postdashboard/post-card/post-card.component';
 import {MatCardModule} from '@angular/material/card';
 import {MatDividerModule} from '@angular/material/divider';
-
+import { CustomHighlightDirective } from './custom directive/cssAdvance.directive';
+import{CustomCreditCard}from'./custom directive/cssCreditcard.directive'
 @NgModule({
   declarations: [
     AppComponent,
@@ -41,7 +42,9 @@ import {MatDividerModule} from '@angular/material/divider';
     MachineBlog1Component,
     PostdashboardComponent,
     PostFormComponent,
-    PostCardComponent
+    PostCardComponent,
+    CustomHighlightDirective,
+    CustomCreditCard
   ],
   imports: [
     BrowserModule,

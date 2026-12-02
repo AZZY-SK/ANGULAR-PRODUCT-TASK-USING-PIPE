@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, ElementRef, ViewChild } from '@angular/core';
+import { IpostArr } from './shared/component/model/post';
+import { postArr } from './shared/component/const/postsdata';
 
 @Component({
   selector: 'app-root',
@@ -7,4 +9,13 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'Task1';
+
+  postArr:IpostArr[]=postArr
+     @ViewChild('input')input!:ElementRef<HTMLInputElement>
+
+    onsubmit(){
+        this.input.nativeElement.value='';
+    }
+
+
 }
