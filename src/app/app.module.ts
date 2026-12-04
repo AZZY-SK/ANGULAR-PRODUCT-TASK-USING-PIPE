@@ -27,6 +27,8 @@ import {MatCardModule} from '@angular/material/card';
 import {MatDividerModule} from '@angular/material/divider';
 import { CustomHighlightDirective } from './custom directive/cssAdvance.directive';
 import{CustomCreditCard}from'./custom directive/cssCreditcard.directive'
+import{SummaryPipe}from'./pipes/summary.pipe'
+import{todopipe}from'./pipes/todo.pipe'
 @NgModule({
   declarations: [
     AppComponent,
@@ -44,7 +46,9 @@ import{CustomCreditCard}from'./custom directive/cssCreditcard.directive'
     PostFormComponent,
     PostCardComponent,
     CustomHighlightDirective,
-    CustomCreditCard
+    CustomCreditCard,
+    SummaryPipe,
+    todopipe
   ],
   imports: [
     BrowserModule,

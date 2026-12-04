@@ -5,17 +5,23 @@ import { ItodoArr } from "../model/todo";
   {
     todoid: '1',
     todoitem: 'Learn Angular',
-    iscompleted: false
+    iscompleted: false,
+    CreatedAt:new Date(),
+    UpdatedAt:null
   },
   {
     todoid: '2',
     todoitem: 'Practice TypeScript',
-    iscompleted: true
+    iscompleted: true,
+    CreatedAt:new Date(),
+    UpdatedAt:null
   },
   {
     todoid: '3',
     todoitem: 'Create Todo App',
-    iscompleted: false
+    iscompleted: false,
+    CreatedAt:new Date(),
+    UpdatedAt:null
   },
  
 ];

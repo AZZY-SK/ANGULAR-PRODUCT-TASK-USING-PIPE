@@ -17,5 +17,13 @@ export class AppComponent {
         this.input.nativeElement.value='';
     }
 
-
+       // summary pipe practice*
+      
+      // employe={
+      //      name:'azzy',
+      //      roll:'developer',
+      //      age:23,
+      //      address:'delhi',
+      //      date:new Date(2026,11,4).toDateString()
+      // }
 }

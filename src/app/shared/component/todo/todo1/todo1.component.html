@@ -43,6 +43,8 @@
                                     <div>
                                       <input type="checkbox" class="mr-4" [checked]="todo.iscompleted">  
                                     <strong>{{todo.todoitem}}</strong>
+                                      <small class=" mt-2 d-block text-muted">CreatedAt : {{todo.CreatedAt|date:'medium'}}</small>
+                                      <small class="d-block text-muted" *ngIf="todo.UpdatedAt">UpdatedAt : {{todo.UpdatedAt|todo}}</small>
                                     </div>
 
                                     <div>

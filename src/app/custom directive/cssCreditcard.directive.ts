@@ -67,5 +67,44 @@
 
 
 
+// import { Directive,ElementRef,HostListener,OnInit,Renderer2 } from "@angular/core";
 
+// @Directive({
+//        selector:'[creditcard]'
+// })
 
+//   export class CustomCreditCard implements OnInit{
+         
+//      constructor(private el:ElementRef,
+//           private renderer:Renderer2
+//      ){
+
+//      }
+//         ngOnInit(): void {
+             
+//         }
+//         @HostListener('keyup',['$event'])
+//             validation(eve:Event){
+//                  let inputel=(eve.target as HTMLInputElement);
+//                  let inputval=inputel.value.replace(/\s/g,'');
+//                      if(inputval.length>16){
+//                           inputval=inputval.substring(0,16);
+//                      }                        
+//                     //    console.log(inputval);
+//                     if(/[^\d]/.test(inputval)){
+//                          inputel.nextElementSibling?.classList.remove('d-none');
+//                     }else{
+//                           inputel.nextElementSibling?.classList.add('d-none');
+//                     }
+//                       inputel.value=this.formatcreditcard(inputval);
+//             }
+
+//             formatcreditcard(data:string):string{
+//                        let Arr:Array<string>=[]
+//                        for(let i=0; i<data.length; i+=4){
+//                               Arr.push(data.slice(i,i+4))
+//                        }
+                         
+//                        return Arr.join(" ");
+//             }
+//   }

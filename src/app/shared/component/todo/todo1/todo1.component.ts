@@ -36,16 +36,20 @@ export class Todo1Component implements OnInit {
 
 
   updatetodo() {
+    
+ let findindex = this.todoArr.findIndex(t => t.todoid === this.editId);
 
     let updatedobj = {
+      ...this.todoArr[findindex],
       todoitem: this.todoitem.nativeElement.value,
       todoid: this.editId,
-      iscompleted: this.Iscomplete.nativeElement.value === "yes" ? true : false
+      iscompleted: this.Iscomplete.nativeElement.value === "yes" ? true : false,
+      UpdatedAt: new Date()
     }
 
     //  let updateid=this.editId;
-    let findindex = todoArr.findIndex(t => t.todoid === this.editId);
-    todoArr[findindex] = updatedobj;
+   
+    this.todoArr[findindex] = updatedobj;
 
     this.todoitem.nativeElement.value = '';
     this._matsnackbar.open(`todo with id ${this.editId} updated successfully`, `close`, {
@@ -61,7 +65,9 @@ export class Todo1Component implements OnInit {
     let todo: ItodoArr = {
       todoitem: this.todoitem.nativeElement.value,
       todoid: this._uuidService.uniqueId(),
-      iscompleted: this.Iscomplete.nativeElement.value === "yes" ? true : false
+      iscompleted: this.Iscomplete.nativeElement.value === "yes" ? true : false,
+      CreatedAt: new Date(),
+      UpdatedAt:null
     }
 
     this.todoitem.nativeElement.value = '';
@@ -82,13 +88,14 @@ export class Todo1Component implements OnInit {
     let getconfirm = confirm(`are you sure you want to delete todo with id ${todoId}`)
     if (getconfirm) {
       let findIndex = this.todoArr.findIndex(t => t.todoid === todoId);
-      todoArr.splice(findIndex, 1);
-    }
-    this._matsnackbar.open(`todo with id ${todoId} is deleted successfully`, `close`, {
+      this.todoArr.splice(findIndex, 1);
+       this._matsnackbar.open(`todo with id ${todoId} is deleted successfully`, `close`, {
       horizontalPosition: 'left',
       verticalPosition: 'top',
       duration: 3000
     })
+    }
+   
   }
 
 
