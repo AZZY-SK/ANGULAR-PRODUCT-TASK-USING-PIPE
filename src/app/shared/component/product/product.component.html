@@ -1,0 +1,44 @@
+<div class="container">
+  <div class="row">
+    <div class="col-md-8 mt-4">
+      <div class="form-group">
+        <label for="input">Search Product</label>
+        <input class="form-control" type="text" id="input" (keyup)="onsearch($event)">
+      </div>
+    </div>
+    <div class="col-md-4 mt-4">
+      <div class="form-group">
+        <label for="option">Select Category</label>
+        <select #select class="form-control" name="option" id="option" (change)="oncategory($event)">
+          <option value="" selected disabled hidden>select</option>
+          <option value="Electronics">Electronics</option>
+          <option value="Fashion">Fashion</option>
+        </select>
+      </div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md-6" *ngFor="let product of products |product:inputval:selectedcatagory">
+      <div class="card h-100">
+        <!-- image -->
+        <img [src]="product.images[0]" class="card-img-top w-100 object-fit-cover" style="height: 350px;"
+          alt="Product Image">
+        <div class="card-body">
+          <h5 class="card-title">{{ product.name }} </h5>
+          <p class="card-text">{{ product.description }}</p>
+          <p> ⭐{{product.rating}} ({{product.reviews_count}}) reviews</p>
+          <h5 class="card-text">₹{{ product.price }}
+            <span class="badge badge-success">{{product.discount_percentage}}%off</span>
+            <br>
+            <small class="text-muted">
+              <del class="text-danger">₹{{ product.original_price }}</del>
+            </small>
+          </h5>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+

@@ -28,7 +28,9 @@ import {MatDividerModule} from '@angular/material/divider';
 import { CustomHighlightDirective } from './custom directive/cssAdvance.directive';
 import{CustomCreditCard}from'./custom directive/cssCreditcard.directive'
 import{SummaryPipe}from'./pipes/summary.pipe'
-import{todopipe}from'./pipes/todo.pipe'
+import{todopipe}from'./pipes/todo.pipe';
+import { ProductComponent } from './shared/component/product/product.component';
+import{ProductPipe}from './pipes/product.pipe'
 @NgModule({
   declarations: [
     AppComponent,
@@ -48,7 +50,9 @@ import{todopipe}from'./pipes/todo.pipe'
     CustomHighlightDirective,
     CustomCreditCard,
     SummaryPipe,
-    todopipe
+    todopipe,
+    ProductComponent,
+    ProductPipe
   ],
   imports: [
     BrowserModule,
